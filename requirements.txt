@@ -1,0 +1,5 @@
+pyspark==4.0.*
+delta-spark==4.0.*
+numpy>=1.26
+pandas>=2.1
+pytest>=7.4

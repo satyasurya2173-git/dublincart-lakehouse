@@ -1,0 +1,25 @@
+{
+  "queries": [
+    {
+      "query": "Q1 revenue by area, last 90 days",
+      "raw_seconds": 4.198,
+      "gold_seconds": 0.408,
+      "latency_reduction_pct": 90.3
+    },
+    {
+      "query": "Q2 top 10 products in a month",
+      "raw_seconds": 2.271,
+      "gold_seconds": 0.159,
+      "latency_reduction_pct": 93.0
+    },
+    {
+      "query": "Q3 repeat customers and revenue share",
+      "raw_seconds": 2.871,
+      "gold_seconds": 0.234,
+      "latency_reduction_pct": 91.9
+    }
+  ],
+  "total_raw_seconds": 9.34,
+  "total_gold_seconds": 0.801,
+  "overall_latency_reduction_pct": 91.4
+}
